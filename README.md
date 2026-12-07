@@ -30,21 +30,36 @@ Three things to know before you start:
 
 ### Claude (web or desktop app): upload a ZIP
 
-You need a Claude account. Skills also work on the free plan.
+You need a Claude account. Skills also work on the free plan. Do the upload on a computer; afterwards the skill also works in the mobile app.
 
-1. On this page, click **Code**, then **Download ZIP**, and unpack the download.
-2. Open the unpacked folder, then the folder `skills`. Inside it is a folder called `learning-coach`. Compress **that** folder into a ZIP file:
-   - Windows: right-click the folder and choose *Compress to ZIP file* (or *Send to > Compressed (zipped) folder*).
-   - macOS: right-click the folder and choose *Compress "learning-coach"*.
-3. In Claude, open **Settings > Capabilities** and switch on **Code execution and file creation** (in the newer layout it is called *Create and edit files*). Skills need this.
-4. Go to **Customize > Skills**, click **+**, then **Create skill**, then **Upload a skill**, and choose your `learning-coach.zip`.
+1. Download [**learning-coach.zip**](https://github.com/scotchline/learning-coach/releases/latest/download/learning-coach.zip) from the latest release. Do not unpack it.
+2. Open the Claude desktop app, or go to [claude.ai](https://claude.ai) in your browser and sign in.
+3. Open **Settings > Capabilities** and switch on **Code execution and file creation** (in the newer layout it is called *Create and edit files*). Skills need this.
+4. Go to [**Customize > Skills**](https://claude.ai/customize/skills), click **+**, then **Create skill**, then **Upload a skill**, and choose `learning-coach.zip`.
 5. Check that the skill is switched on in the list.
 
 Then start a new chat and ask something you want to learn, for example "Help me understand net present value". The skill loads on its own when you ask to learn, understand, revise or be quizzed.
 
-If the upload fails, the usual cause is that the whole repository was zipped. The ZIP must contain the folder `learning-coach` with `SKILL.md` directly inside it.
+**New version:** download the new ZIP, delete the old learning-coach in **Customize > Skills**, upload the new ZIP and start a new chat. Your learning log stays, it is your own note.
 
-Menu names in Claude change from time to time. The steps above follow Anthropic's help article "Use skills in Claude" as of November 2026.
+**Building the ZIP yourself:** compress the folder `skills/learning-coach` (not the whole repository). The ZIP must contain the folder `learning-coach` with `SKILL.md` directly inside it. Zipping the whole repository is the usual reason an upload fails.
+
+Menu names in Claude change from time to time. The steps above follow Anthropic's help article "Use skills in Claude" as of December 2026.
+
+### Gemini: upload the same ZIP
+
+Gemini accepts the same `learning-coach.zip`. Skills are available for personal Google accounts aged 18 or over; school and work accounts get them in 2027.
+
+1. Go to [gemini.google.com](https://gemini.google.com) and sign in.
+2. In the left sidebar, click **Customize**, then **Skills** (if you do not see Customize, click **More** first).
+3. Click **Create**, then **Upload**, choose `learning-coach.zip`, click **Upload** and then **Create**.
+4. Start a new chat and ask a learning question.
+
+To update, open the skill and choose **More > Replace skill**. The skill is written for Claude and has not been tested in Gemini yet.
+
+### Other assistants
+
+Many assistants can now install skills, but the menus differ and change often. Ask the assistant itself: "I have a skill as a ZIP file with a SKILL.md inside. Can I install skills here? If yes, tell me step by step where to click. If not, how can I give you permanent instructions?" If it cannot install skills, use the paste-in prompt below.
 
 ### Claude Code
 
@@ -60,7 +75,7 @@ mkdir -p ~/.claude/skills && cp -r learning-coach/skills/learning-coach ~/.claud
 
 The skill is then available in every project on that machine. To use it in one project only, copy it to `.claude/skills/` inside that project. Start a new session and ask a learning question, or type `/learning-coach`.
 
-### ChatGPT and other assistants: the paste-in prompt
+### ChatGPT: the paste-in prompt
 
 Assistants without skill support can use [`portable/prompt.md`](portable/prompt.md). It is a short version of the same rules.
 
@@ -150,9 +165,15 @@ Planned for later versions: the modes "feedback on my work" and "teach-back", an
 
 **Gut zu wissen:** Mit «sag es mir einfach» bekommst du die Antwort, ohne Vortrag. Bei benoteten Arbeiten erklärt der Coach Methoden und gibt Rückmeldung zu deinem Entwurf, schreibt die Arbeit aber nicht. Gewöhnliche Aufträge wie eine E-Mail oder eine Tabelle erledigt er einfach.
 
-**Installation in Claude:** Repository als ZIP herunterladen und entpacken. Den Ordner `skills/learning-coach` als ZIP komprimieren. In Claude unter *Settings > Capabilities* die Code-Ausführung einschalten, dann unter *Customize > Skills* auf *+*, *Create skill*, *Upload a skill* klicken und das ZIP hochladen. Details stehen oben unter [Install](#install).
+**Installation in Claude:** [`learning-coach.zip`](https://github.com/scotchline/learning-coach/releases/latest/download/learning-coach.zip) herunterladen, nicht entpacken. Claude Desktop öffnen oder im Browser auf claude.ai gehen. Unter *Settings > Capabilities* die Code-Ausführung einschalten, dann unter *Customize > Skills* auf *+*, *Create skill*, *Upload a skill* klicken und die ZIP-Datei hochladen. Details stehen oben unter [Install](#install).
 
-**ChatGPT und andere:** Den Text aus [`portable/prompt.md`](portable/prompt.md) als erste Nachricht in einen neuen Chat einfügen oder in ChatGPT bei den *Custom instructions* hinterlegen.
+**Gemini:** Dieselbe ZIP-Datei unter *Customize > Skills > Create > Upload* hochladen. Nur für private Google-Konten ab 18 Jahren, in Gemini noch nicht getestet.
+
+**ChatGPT:** Den Text aus [`portable/prompt.md`](portable/prompt.md) als erste Nachricht in einen neuen Chat einfügen oder in ChatGPT bei den *Custom instructions* hinterlegen.
+
+**Andere KIs:** Die KI direkt fragen, ob und wie sie Skills installieren kann. Sonst den Text aus `portable/prompt.md` verwenden.
+
+**Anleitung für Studierende:** [learning-coach.quark.design](https://learning-coach.quark.design)
 
 **Grenzen:** Der Skill wurde noch nicht mit Studierenden evaluiert. Er verspricht weder schnelleres Lernen noch bessere Noten. Die Forschung, auf die er sich stützt, zeigt, dass Leitplanken Schaden verhindern und das Üben wirksamer machen. Die KI kann sich fachlich irren, also prüfe Formeln und Definitionen im Skript nach. Wiederholungen finden nur statt, wenn du dein Lernjournal führst und wieder mitbringst.
 
