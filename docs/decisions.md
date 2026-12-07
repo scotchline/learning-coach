@@ -8,6 +8,12 @@ Each entry says what was decided, why, what was considered and not chosen, and w
 
 ## 7 December 2026
 
+### Release 0.6.0: changes after the pilot survey
+
+- **Decided:** at the author's request, the changes below are released as version 0.6.0, right after they were written.
+- **Shipped untested:** scenarios 23 and 24 and the changed scenario 15 have not been run, on the skill or on the paste-in prompt, and neither has a trigger check for "learn this whole lecture". The older weaknesses listed under 0.5.0 still apply.
+- **Where:** `SKILL.md`, version 0.6.0; `dist/learning-coach.zip` (checked to match the skill folder); the GitHub release v0.6.0; README, the release example.
+
 ### Changes after the pilot survey
 
 Four Master's students in psychology tried the coach and answered an online survey (results shared by the author as `20261205_Ergebnisse_der_Umfrage.pptx`). Three used ChatGPT and one Google Gemini, so most of them used the paste-in prompt, not the skill. They praised the learning log, the direct correction of answers and the questions that build on each other. Usefulness was rated 4.5 of 7 and "would keep using it" 4.0, with opinions split. They asked for more help with learning a whole lecture and found the summaries too brief. Of ten ratings, "confidence with difficult material" (4.25) and "structuring my learning" (4.5) were the lowest; "explaining in my own words" (6.5) the highest.
