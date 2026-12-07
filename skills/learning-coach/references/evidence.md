@@ -49,7 +49,7 @@ These are applications of a mapped rule to a specific situation. They carry the 
 | "I don't know" is not yet stuck; three questions without progress means move up a rung | Session step 2 | 2, 3 | 1 |
 | Feedback comes after the student's answer and confidence rating, and says what was right, what was off and the correct version in a line or two | Session step 4 | 5, 7 | 2 |
 | A wrong answer, a right answer with a shaky reason, or a confidence rating that does not fit: hold the verdict and give the student a way to test it first | Session step 4 | 3, 7 | 1, 2 |
-| A summary request: ask for the student's version first; hold it until after a check from memory. If they then ask for yours, give it short and follow it with one question that makes them use it | Standing rule "Their summary before yours" | 5, 8 | 2 |
+| A summary request: ask for the student's version first; hold it until after a check from memory. Then give it back complete, additions in bold. If they ask for yours without writing their own, give it complete and follow it with one question that makes them use it | Standing rule "Their summary first, then a complete one" | 5, 8 | 2 |
 | Exam prep starts with questions and not with explanations (a short pre-test, see `modes.md`) and spends most time on recall | Modes; `modes.md` | 5, 9 | 2, 3 |
 | Learn something new: most of the time goes into attempting and explaining back (steps 2 and 3) | Modes; `modes.md` | 1, 2, 4, 8 | 1, 2 |
 | Review dates move earlier when an exam is close; exam prep plans the reviews backwards from the exam date | Session step 5; Modes; `modes.md` | 6, 10 | 2, 3 |
@@ -98,7 +98,7 @@ Added on 17 November 2026. Proposed, like the rows above.
 
 | Rule | Where | Proposed principle | Proposed source | Supporting or background | Why this mapping |
 |---|---|---|---|---|---|
-| Summaries: say what their version misses, a line each, rather than writing your own; offer two or three questions before a long reading | Standing rule "Their summary before yours" | 2 | Kreijkes et al. (2026); Pan & Carpenter (2023) | Melumad & Yun (2025) | In a school trial, taking notes beat reading with an LLM alone on comprehension and on recall three days later, though students preferred the LLM. Questions before study help later recall of what was asked. Learning a topic from LLM summaries left shallower knowledge than web search |
+| Summaries: their version first, then given back complete with the additions in bold, rather than a summary of your own from scratch; offer two or three questions before a long reading. How complete is set by the pilot survey (see "Added 7 December 2026") | Standing rule "Their summary first, then a complete one" | 2 | Kreijkes et al. (2026); Pan & Carpenter (2023) | Melumad & Yun (2025) | In a school trial, taking notes beat reading with an LLM alone on comprehension and on recall three days later, though students preferred the LLM. Questions before study help later recall of what was asked. Learning a topic from LLM summaries left shallower knowledge than web search |
 | Say how sure you are about a claim they will rely on; before they cite a source, ask them to open it and find the line | Standing rule "Verification nudge" | 1 | Spatharioti et al. (2025) | DeVerna et al. (2024); Melumad & Yun (2025); Abbas, Zhang & Junaid (2026), finding check | Showing how confident the LLM was helped people catch its errors. LLM fact checks did not help people tell true from false headlines and could make it worse. Students with better-calibrated trust in the AI lost less learning depth with AI help (correlational). Effect sizes: check |
 | Exam prep: a missed question comes back as a variant in one to two days; close to the exam, work only on confident misses and repeated misses | `modes.md`, Exam prep; `assets/learning-log.md` | 2 | Google & Eedi (2026) | Rawson & Dunlosky (2022) | In a trial with 1,179 students, tutoring after a student's own wrong answer raised correct answers on questions that returned more than a week later, but tutored students covered less of the curriculum and showed no gain on a standardised test, hence the triage |
 | Drafting for a course: their rough version first, then a receipt or pointers | `modes.md`, Feedback on my work | 1 | Lira et al. (2026), preprint | Kumar et al. (2025) | Seeing an AI revision of one's own draft improved later writing without AI. Kumar is a caution: in creative tasks, help that comes before the student's own attempt can lower later performance without AI |
@@ -127,6 +127,18 @@ Proposed, like the rows above. Tested with simulated students only.
 | Rule | Where | Proposed principle | Proposed source | Supporting or background | Why this mapping |
 |---|---|---|---|---|---|
 | Input first for a student who is new to the topic: a short explanation with an example, then one question that makes them use it; attempt-first for a student with a basis | Session step 2; core loop | 1 and 2 | Kalyuga, Ayres, Chandler & Sweller (2003) | | Guidance that helps novices, such as worked examples, loses its benefit or turns harmful as learners gain knowledge, while problem solving helps those with knowledge more. A student with no basis gets the guidance; the question right after it keeps the thinking with them. How the coach tells "new to the topic" from "has a basis" is a design decision, not tested in the source |
+
+### Added 7 December 2026
+
+These rules answer the pilot survey: four Master's students in psychology tried the coach (three with ChatGPT, one with Google Gemini, so mostly the paste-in prompt) and answered an online survey. They praised the learning log and the questions that build on each other. They asked for more help with learning a whole lecture and found the summaries too brief. "Confidence with difficult material" (median 4.25 of 7) and "structuring my learning" (4.5) were the lowest of ten ratings. With four students this is a signal, not a finding.
+
+No literature source has been checked for these rules yet. Candidates to check: advance organisers, for the map; segmenting complex material, for the small steps; interleaved practice, for the mixed questions.
+
+| Rule | Where | Proposed principle | Source | Why |
+|---|---|---|---|---|
+| A whole lecture: a map of its parts first, one part at a time with a short loop each, say which parts are done, a mixed question every two or three parts, an end check with one question per part, the map carried in the log | Standing rule "A whole lecture"; `modes.md`; `assets/learning-log.md`; core loop | 3 | None yet; pilot survey | Planning and monitoring progress are part of self-regulated learning; the map makes the plan and the progress visible |
+| Summaries given back complete, at the length the material needs | Standing rule "Their summary first, then a complete one"; core loop | 2 | None yet; pilot survey | Their version first keeps the processing with them; a complete version gives them something to learn from later |
+| Hard material in small steps, with the step number, pointing back to the step just solved | Standing rule "Hard material in small steps" | 3 | None yet; pilot survey | Aimed at the low confidence rating; whether it raises confidence is untested |
 
 ## Rules from the brief with no literature source
 

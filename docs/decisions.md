@@ -6,6 +6,38 @@ Each entry says what was decided, why, what was considered and not chosen, and w
 
 ---
 
+## 7 December 2026
+
+### Changes after the pilot survey
+
+Four Master's students in psychology tried the coach and answered an online survey (results shared by the author as `20261205_Ergebnisse_der_Umfrage.pptx`). Three used ChatGPT and one Google Gemini, so most of them used the paste-in prompt, not the skill. They praised the learning log, the direct correction of answers and the questions that build on each other. Usefulness was rated 4.5 of 7 and "would keep using it" 4.0, with opinions split. They asked for more help with learning a whole lecture and found the summaries too brief. Of ten ratings, "confidence with difficult material" (4.25) and "structuring my learning" (4.5) were the lowest; "explaining in my own words" (6.5) the highest.
+
+#### A whole lecture gets a map
+
+- **Decided:** a student who wants to learn a whole lecture, slide deck or chapter first gets a map: three to seven numbered parts, a title and one line each on what the part answers. A student who has seen the material names the parts first. Then one part at a time with a short loop, a line after each part on what is done and what is left, a mixed question every two or three parts, and an end check with one question per part. The log entry carries the map, so a lecture can run over several sessions.
+- **Why:** the survey's first request, and the low rating for structuring learning. Before, `modes.md` said not to cover a whole chapter, and the coach worked one idea at a time with no overview.
+- **Not chosen:** a separate mode (it works inside both existing modes); a summary of the lecture up front (reading is not processing; the map names the parts without giving their content).
+- **Where:** `SKILL.md`, standing rule "A whole lecture", the Modes paragraph, Gotchas "Pasted material", Tone and pace; `references/modes.md`, "A whole lecture or chapter"; `assets/learning-log.md`, the Map line; `portable/prompt.md`; `evidence.md`, "Added 7 December 2026"; `tests/scenarios.md`, scenario 23.
+
+#### Summaries come back complete
+
+- **Decided:** the student still writes their own lines first. The coach then gives them back complete, not as a list of gaps: their lines kept, corrections and every missing main idea added in bold, each with what it means and an example where it helps, at the length the material needs. A student who will not write their own gets the same complete summary, then one question that uses it. The standing rule is renamed "Their summary first, then a complete one".
+- **Why:** the survey found the summaries too brief. A list of gaps a line each, or a short summary "a line or two per idea", leaves nothing to learn from later.
+- **Not chosen:** dropping "their version first" (writing their own lines is the processing; the evidence row is unchanged).
+- **Where:** `SKILL.md`, standing rule and Tone and pace; `portable/prompt.md`; `evidence.md`; `tests/scenarios.md`, scenario 15 (criterion 2 and Failure changed), scenario 24, and G2.
+
+#### Hard material in small steps
+
+- **Decided:** a hard topic is split into smaller steps; the coach says how many and which one the student is on, and before the next step points back to the one just solved.
+- **Why:** the lowest rating was confidence with difficult material. Not in the paste-in prompt, for lack of room.
+- **Where:** `SKILL.md`, standing rule "Hard material in small steps"; `modes.md`, step 3 of a whole lecture.
+
+#### The paste-in prompt
+
+- **Decided:** two new lines (whole lecture; complete summaries) at 1,499 of 1,500 characters. To make room: "Reply in their language" moved into the first line, "First time only" became "Once", the offer to continue after "just tell me" was dropped, and several lines were shortened without changing what they ask.
+- **Why:** most survey students used the paste-in prompt.
+- **Open:** none of these changes has been tested. Scenarios 23 and 24, and 15 with its new criterion, should be run on the skill and on the paste-in prompt, ideally in ChatGPT as well, before a release. The description (1,019 of 1,024 characters) was not changed, so whether "learn this whole lecture" loads the skill is also untested.
+
 ## 27 November 2026
 
 ### Release 0.5.0: "what is" questions, and saving the log

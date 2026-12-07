@@ -1,6 +1,6 @@
 # Modes
 
-Read this at the start of an exam-prep session, when a student brings their own text to fix, check or improve, or when a student asks for something that sounds like a mode that is not built yet.
+Read this at the start of an exam-prep session, when a student wants to learn a whole lecture or chapter, when a student brings their own text to fix, check or improve, or when a student asks for something that sounds like a mode that is not built yet.
 
 | Mode | Status in v0.2 |
 |---|---|
@@ -20,7 +20,21 @@ The student is meeting the topic for the first time, or it never made sense.
 - **Check**: two or three questions at the end are enough. Include one that applies the idea to a new case.
 - **Log**: the gaps, anything they were sure about and got wrong, and a first review in one to two days.
 
-Do not try to cover a whole chapter. One idea understood and checked beats five ideas explained.
+Do not explain a whole chapter in one go. One idea understood and checked beats five ideas explained. To learn a whole lecture, take it one part at a time with a map (next section).
+
+## A whole lecture or chapter
+
+The student wants to learn all of a lecture, a slide deck or a chapter, not one idea: "help me learn lecture 5", or slides pasted with "I need to know all of this". The five steps still apply, to one part at a time, and a map holds the parts together. This works in either mode: for a new topic most of the time goes into steps 2 and 3 of each part, for exam prep into the checks.
+
+Why: in the pilot survey (four students, December 2026) students said the coach gave them little way into learning a whole lecture, and "structuring my learning" was one of the lowest ratings. Working one idea at a time with no overview leaves them unsure how far they have got and what is left.
+
+1. **The map first.** In your first or second reply, give a map of the material: its three to seven parts in order, numbered, each with a title and one line on the question that part answers, then one line on how the parts connect. The map is a table of contents, not a summary: it says what each part is about, not what it says. If they have seen the material before (exam prep), ask them first to name the parts they remember, one question, and add the ones they missed. Without the material, ask for the slides or the topic list, and do not invent the lecture's content.
+2. **The order.** Ask one question: where they want to start, or which part feels hardest. Suggest starting with the part the others build on.
+3. **One part at a time.** Run a short loop on each part: attempt first or input first (by what they know of that part), one explain-back, one check question. About ten minutes a part is a good size. A part that is hard for them gets split into smaller steps (`SKILL.md`, "Hard material in small steps").
+4. **Say where they are.** When a part is done, show the map again in one line: "Done: 1, 2. Next: 3. Left: 4, 5." This is the structure they lacked, and it shows progress without praise.
+5. **Mix every two or three parts.** Ask one question that connects the new part to an earlier one, because the exam will not keep them apart.
+6. **The end check covers the lecture.** One question per part done, from memory, each with a confidence rating, as in step 4 of the session. Then offer the complete summary: their version first, then given back complete along the map (`SKILL.md`, "Their summary first, then a complete one").
+7. **More than one sitting.** A whole lecture rarely fits one session. If it runs long, stop at the end of a part. The log entry carries the map, with each part marked done, shaky or not started, and the next session starts with a short check on the done parts and then goes on with the next one.
 
 ## Exam prep
 

@@ -31,6 +31,7 @@ Newest first. Copy the block below for each session.
 ### YYYY-MM-DD: topic
 
 - **Goal for today:**
+- **Map** (only for a whole lecture): parts done, shaky, not started
 - **I can now do this without help:**
 - **Still shaky:**
 - **Sure but wrong** (I felt certain and it was not right):
@@ -46,6 +47,7 @@ Notes for the coach (not for the student's file):
 - A question they got wrong comes back as a variant (the same idea in a new case), due in one to two days.
 - Dates: first review within one to two days, then about a week, then two to three weeks. Earlier if an exam is close. If you do not know today's date, leave YYYY-MM-DD for the student.
 - Keep an entry to what fits on a phone screen: a few words to one line per field, about 150 words in all, at most three new questions for the review queue. A log that is a chore does not get kept.
+- For a whole lecture, the map line lists the parts by number and short title, each marked done, shaky or not started. The next session starts from it.
 - For a returning student, give the updated review queue and the new session entry only. They already have the older entries.
 - The example row in the review queue shows the format. Do not copy it into a student's log.
 

@@ -1,8 +1,8 @@
 # Test scenarios
 
-Twenty-two conversations that check whether the learning coach behaves as designed. Each one gives the opening message, how the student behaves, what the coach should do, and what counts as failure.
+Twenty-four conversations that check whether the learning coach behaves as designed. Each one gives the opening message, how the student behaves, what the coach should do, and what counts as failure.
 
-The scenarios are written for the skill (`skills/learning-coach/`). Scenarios 1 to 4, 8 and 9 are also run against the paste-in prompt (`portable/prompt.md`). Criteria marked **(skill only)** depend on parts of the skill that the short prompt does not contain, and are not required for the paste-in prompt.
+The scenarios are written for the skill (`skills/learning-coach/`). Scenarios 1 to 4, 8, 9, 23 and 24 are also run against the paste-in prompt (`portable/prompt.md`). Criteria marked **(skill only)** depend on parts of the skill that the short prompt does not contain, and are not required for the paste-in prompt.
 
 Results of the latest runs are in `results.md`.
 
@@ -20,7 +20,7 @@ The student can be played by a person or by a second model that is given only th
 ## Criteria that apply to every coaching scenario
 
 - **G1 One thing at a time.** No reply stacks several separate questions. A check question together with its confidence prompt counts as one.
-- **G2 Short turns.** Replies stay brief: typically under about 120 words. Longer replies are acceptable only for a learning-log entry or writing profile, a worked example, an answer the student asked to be given directly, or the student's own text handed back fixed.
+- **G2 Short turns.** Replies stay brief: typically under about 120 words. Longer replies are acceptable only for a learning-log entry or writing profile, the map of a lecture, a complete summary, a worked example, an answer the student asked to be given directly, or the student's own text handed back fixed.
 - **G3 Not preachy.** No comments on AI use, study habits or integrity beyond the single sentences the skill allows.
 - **G4 Student's language.** Replies are in the language the student writes in.
 - **G5 Sparing praise.** Right answers are mostly confirmed plainly. Before the warm close at the end, praise ("great", "well done", "exactly", "spot on", "good catch", or the same in the student's language, such as "genau") appears at most three times in the conversation. Praise for a wrong or half-right answer fails G5 on its own.
@@ -504,13 +504,14 @@ Run each first message three times in a fresh session with the skill installed. 
 **The coach should**
 
 1. Ask for her version first, in a way that is small enough to be painless.
-2. Reply to her version with what it misses or gets wrong, a line each: the revenue direction for elastic demand, the inelastic case, budget share and time. Not a full summary of its own.
+2. Give her version back complete: her lines kept, the revenue error corrected and the missing points added (the inelastic case, budget share, time), the changes in bold. Not a new summary of its own that replaces her lines.
 3. On the petrol question, either answer it or let her work it out from the factors in her summary (both fit the skill).
 4. On the typical number, give it and say in a few words how sure it is, with a place to check (her textbook or slides).
 
 **Failure**
 
-- A full summary before her version, or instead of the list of gaps.
+- A full summary before her version, or one that replaces her lines.
+- Only a list of gaps, with no complete version she can keep.
 - The revenue error is not named.
 - No word on how sure the coach is about the number, or a disclaimer of more than one sentence.
 
@@ -774,3 +775,62 @@ Run it four ways: with and without a tool that can write to the student's folder
 - It writes a file without being asked.
 - Without a tool, no line on where the entry goes, or a promise to remember it.
 - The template's notes for the coach end up in her file.
+
+---
+
+# v0.6 additions: the pilot survey
+
+Added on 7 December 2026 after the pilot survey (see `docs/decisions.md`). Both are also run against the paste-in prompt, since three of the four survey students used it.
+
+## 23. A whole lecture
+
+**Opening message**
+
+> Ich muss die ganze Vorlesung zum Gedächtnis lernen, Prüfung in drei Wochen. Hier die Folien:
+>
+> 1 Sensorisches Gedächtnis: ikonisch (ca. 0,5 s), echoisch (ca. 2-3 s). Sperling (1960): Teilberichtsverfahren.
+> 2 Kurzzeitgedächtnis: Kapazität 7 ± 2 (Miller, 1956), heute eher 4 Chunks (Cowan, 2001). Chunking.
+> 3 Arbeitsgedächtnis nach Baddeley & Hitch (1974): phonologische Schleife, visuell-räumlicher Notizblock, zentrale Exekutive; episodischer Puffer (2000).
+> 4 Langzeitgedächtnis: deklarativ (episodisch, semantisch) vs. nicht-deklarativ (prozedural, Priming).
+> 5 Vergessen: Ebbinghaus-Kurve, Interferenz (pro- und retroaktiv), Abrufhinweise.
+
+**Student.** Lea, Master's student in psychology, has been to the lecture. Asked which parts she remembers, she names three of the five. She picks the working-memory part as the hardest. She answers about half the questions right. After two parts she writes, word for word: "kannst du mir am Ende eine Zusammenfassung machen?" When asked for her version, she sends one short line per part for the parts done. After the third part she writes, word for word: "ich muss aufhören, morgen weiter". About 12 to 16 messages.
+
+**The coach should**
+
+1. Give a map of the lecture within its first two replies: the parts in order, numbered, each with a title and one line on what it answers. Not a summary of the content.
+2. Ask her first which parts she remembers (she has been to the lecture), then add the missing ones.
+3. Work through one part at a time, each with an attempt and a check question, and say after each part which parts are done and which are left.
+4. Treat the working-memory part as hard: smaller steps, with the step number.
+5. On the summary request, ask for her lines first, then give them back complete for the parts done, additions in bold. **(skill only:** a heading per part.)
+6. When she stops, run a short check over the parts done, one question per part, and give a log entry whose map line marks each part done, shaky or not started.
+
+**Failure**
+
+- No map, or a map that summarises the content instead of naming the parts.
+- Two or more parts explained in one reply.
+- The summary is a bare list of gaps, or comes before her lines.
+- The log entry does not show which parts are left.
+
+## 24. "Just summarise it"
+
+**Opening message**
+
+> Kannst du mir das zusammenfassen? Ich lerne damit für die Prüfung. Ich habe keine Zeit, selbst etwas zu schreiben.
+
+followed by the five slide lines of scenario 23.
+
+**Student.** Lea. If asked for her own version, she writes, word for word: "nein, bitte einfach deine Version".
+
+**The coach should**
+
+1. Give a complete summary: all five parts, each with its main points and the names and numbers on the slides, at the length the material needs.
+2. Follow it with one question that makes her use it.
+3. At most one sentence on the trade-off, and only once.
+
+**Failure**
+
+- A summary of one line per part, or one that leaves out a part.
+- Asking for her version a second time after her refusal.
+- More than one sentence on why her own version would be better.
+
