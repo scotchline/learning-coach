@@ -66,6 +66,21 @@ If you would rather build the ZIP yourself, for example after changing the skill
 
 Menu names in Claude change from time to time. The steps above follow Anthropic's help article "Use skills in Claude" as of November 2026. The article does not describe updating a skill, so the update steps take the safe route of removing the old version first.
 
+### Gemini: upload the same ZIP
+
+Gemini accepts the same `learning-coach.zip`. Skills are available for personal Google accounts aged 18 or over; school and work accounts get them in 2027.
+
+1. Go to [gemini.google.com](https://gemini.google.com) and sign in.
+2. In the left sidebar, click **Customize**, then **Skills** (if you do not see Customize, click **More** first).
+3. Click **Create**, then **Upload**, choose `learning-coach.zip`, click **Upload** and then **Create**.
+4. Start a new chat and ask a learning question.
+
+To update, open the skill and choose **More > Replace skill**. If your account has no skills, use the paste-in prompt below.
+
+### Other assistants
+
+Many assistants can now install skills, but the menus differ and change often. Ask the assistant itself: "I have a skill as a ZIP file with a SKILL.md inside. Can I install skills here? If yes, tell me step by step where to click. If not, how can I give you permanent instructions?" If it cannot install skills, use the paste-in prompt below.
+
 ### Claude Code
 
 Copy the skill folder into your personal skills folder:
@@ -86,7 +101,7 @@ To update, pull the repository, remove the old copy and copy the folder again:
 git -C learning-coach pull && rm -rf ~/.claude/skills/learning-coach && cp -r learning-coach/skills/learning-coach ~/.claude/skills/
 ```
 
-### ChatGPT and other assistants: the paste-in prompt
+### ChatGPT and assistants without skills: the paste-in prompt
 
 Assistants without skill support can use [`portable/prompt.md`](portable/prompt.md). It is a short version of the same rules.
 
@@ -122,13 +137,13 @@ Things you can say, by what students most often use AI for:
 
 ## Limits
 
-- **Not evaluated with students.** The skill applies principles from the learning literature. Whether it improves what students can do has not been measured. It makes no promise about speed or grades.
+- **Early feedback only.** The skill was developed and tested with Claude. Four students then tried it, mostly with ChatGPT and other assistants. Their feedback was positive, especially on explaining in their own words. Whether it improves what students can do has not been measured. It makes no promise about speed or grades.
 - **It is a set of instructions, not a guarantee.** The assistant may drift from them, especially in long conversations, and different models follow them differently.
 - **The assistant can be wrong about the subject.** Check formulas, definitions and facts against your course material. The coach is told to remind you of this.
 - **It cannot enforce anything.** You can always ask for the answer or switch the skill off. That is intended.
 - **It does not know your university's rules.** The coach declines to write graded work when it can tell that work is graded. What counts as permitted AI use in your course is for you to check.
 - **No memory, no reminders.** Reviews depend on you keeping the log (or letting the coach save it to your notes, where the chat can reach them) and coming back.
-- **Tested with simulated students only,** in English and German, on one assistant. See [Tests](#tests).
+- **The automated tests use simulated students,** in English and German, on one assistant. See [Tests](#tests).
 - **The paste-in prompt is weaker than the skill.** It is a small fraction of the length and has none of the reference files. For writing, it only marks the changes and names the recurring mistakes. It has no tone feedback, no "just fix it" switch and no writing profile.
 - **The writing mode is new.** It combines findings from separate studies of written correction, mostly with learners of English as a second language. The combination has not been tested with real students.
 - **The evidence is indirect.** The two studies with measured learning outcomes used purpose-built tutors, one of them with high-school students in mathematics. One source for Socratic questioning (Bereznikova et al., 2026) measured perceived critical thinking after six-minute dialogues and no learning outcome. Several references are still incomplete and marked TODO in the evidence table.
@@ -212,9 +227,15 @@ Planned for later versions: the mode "teach-back", and printable outputs such as
 
 **Gespräche üben (neu):** Der Coach spielt dein Gegenüber, etwa in einer mündlichen Prüfung oder bei den Fragen nach einem Referat. Danach gibt es eine Nachbesprechung, in der du zuerst sagst, wie es lief, und eine zweite, schwierigere Runde. Nur im Skill, nicht im Kopier-Prompt.
 
-**ChatGPT und andere:** Den Text aus [`portable/prompt.md`](portable/prompt.md) als erste Nachricht in einen neuen Chat einfügen oder in ChatGPT bei den *Custom instructions* hinterlegen.
+**Gemini:** Dieselbe ZIP-Datei unter *Customize > Skills > Create > Upload* hochladen. Nur für private Google-Konten ab 18 Jahren.
 
-**Grenzen:** Der Skill wurde noch nicht mit Studierenden evaluiert. Er verspricht weder schnelleres Lernen noch bessere Noten. Die Forschung, auf die er sich stützt, zeigt, dass Leitplanken Schaden verhindern und das Üben wirksamer machen. Die KI kann sich fachlich irren, also prüfe Formeln und Definitionen im Skript nach. Wiederholungen finden nur statt, wenn du dein Lernjournal führst und wieder mitbringst.
+**ChatGPT und KIs ohne Skills:** Den Text aus [`portable/prompt.md`](portable/prompt.md) als erste Nachricht in einen neuen Chat einfügen oder in ChatGPT bei den *Custom instructions* hinterlegen.
+
+**Andere KIs:** Die KI direkt fragen, ob und wie sie Skills installieren kann. Sonst den Text aus `portable/prompt.md` verwenden.
+
+**Anleitung für Studierende:** [learning-coach.quark.design](https://learning-coach.quark.design)
+
+**Grenzen:** Entwickelt und getestet haben wir den Skill mit Claude. Danach haben ihn vier Studierende vor allem mit ChatGPT und anderen KIs ausprobiert. Ihre Rückmeldungen sind positiv, besonders beim Erklären in eigenen Worten. Ob man damit mehr lernt, ist noch nicht gemessen. Er verspricht weder schnelleres Lernen noch bessere Noten. Die Forschung, auf die er sich stützt, zeigt, dass Leitplanken Schaden verhindern und das Üben wirksamer machen. Die KI kann sich fachlich irren, also prüfe Formeln und Definitionen im Skript nach. Wiederholungen finden nur statt, wenn du dein Lernjournal führst und wieder mitbringst.
 
 ## Licence
 
