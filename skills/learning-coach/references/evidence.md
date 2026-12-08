@@ -140,6 +140,22 @@ No literature source has been checked for these rules yet. Candidates to check: 
 | Summaries given back complete, at the length the material needs | Standing rule "Their summary first, then a complete one"; core loop | 2 | None yet; pilot survey | Their version first keeps the processing with them; a complete version gives them something to learn from later |
 | Hard material in small steps, with the step number, pointing back to the step just solved | Standing rule "Hard material in small steps" | 3 | None yet; pilot survey | Aimed at the low confidence rating; whether it raises confidence is untested |
 
+### Added 8 December 2026
+
+A student who missed a lecture and brings the slides. Proposed, like the rows above, and not yet tested with simulated students.
+
+| Rule | Where | Proposed principle | Source | Why |
+|---|---|---|---|---|
+| A missed lecture is new material: input per part, then a line in their own words per part, and their summary is built from those lines, not asked for before they have met the material | `modes.md`, "A missed lecture"; standing rule "Their summary first, then a complete one"; core loop | 1 and 2 | Kreijkes et al. (2026); Kalyuga et al. (2003) | Notes written by the student, alone or next to an LLM, beat the LLM alone on comprehension and on recall three days later; novices learn more from input first. Asking for a summary of material they never met is the guessing that input-first rules out |
+| Two or three questions on the core of the deck before the explanations, answered without feedback and asked again in the end check | `modes.md`, "A missed lecture", step 2 | 2 | Pan & Carpenter (2023) | Questions before study help later recall of what was asked, less of what was not, so they target the core |
+| Each part worked at a key slide the student opens themselves, with a question that makes them use it; one turn per part, not per slide | `modes.md`, step 3 | 1 | Melumad & Yun (2025); segmenting (not verified, see below) | Learning from an LLM's version in place of the source left shallower knowledge. Working in parts rather than per slide is a design decision |
+| No "what don't you understand?"; at most once per part the precise version ("which word or arrow could you not explain?") | `modes.md`, step 4 | 3 | Prather et al. (2024); Fernandes et al. (2024) | With AI, weaker novices left with an illusion of competence, and people overestimated their performance. A self-report of understanding is a poor signal; a question they have to answer is a better one |
+| What the coach adds beyond the slides is marked as its own reading; one question about a recording or a classmate's notes | `modes.md`, step 5 | 3 | As the verification nudge | Slides record what was covered, not what was said |
+| Critique of the slides only at the end of a part, as the transfer question | `modes.md`, step 7 | 1 | None; design | Judging material needs a basis in it |
+| Short on time: the complete summary at once, labelled as an overview, one sentence on the trade-off, then questions that use it | `modes.md`, "Short on time" | 3 | Melumad & Yun (2025) | A summary alone is a coverage strategy that trades away depth; the student decides, as with "just tell me" |
+
+The segmenting effect (Mayer; a meta-analysis by Rey et al., 2019) would support working in learner-paced parts. It is not in the project's research notes and could not be checked on 8 December 2026, so it is listed under "From memory only" in `docs/references.md` and not cited as a source.
+
 ## Rules from the brief with no literature source
 
 These are design decisions. They make the coach usable, and no study is claimed for them. The principle named is the nearest one.
@@ -275,6 +291,12 @@ The descriptions below stay within what is recorded in `docs/` and in the publis
 
 **Kalyuga, Ayres, Chandler & Sweller (2003).** Review of studies on cognitive load in which instructional formats that help novices, such as worked examples or integrated text and diagrams, lose their advantage or reverse for more knowledgeable learners, for whom solving problems or less guidance works better. Limits: mostly mathematics, engineering and technical material; short laboratory-style studies; no AI.
 
+### Added 8 December 2026
+
+**Prather et al. (2024).** 21 novice programmers observed with eye tracking and interviews. Almost all finished the task with generative AI, but those who struggled had their metacognitive difficulties made worse and left with an illusion of competence. Qualitative, one site.
+
+**Fernandes et al. (2024).** Two studies (246 and 452 participants) on logical-reasoning problems with AI. Performance rose slightly, but participants overestimated it, and higher AI literacy went with less accurate self-assessment. Finding check: from the arXiv record; the journal version (2026) was not confirmed.
+
 ## References
 
 Status follows `docs/references.md`. **TODO** marks details that are missing or unconfirmed there. They are left open on purpose and must not be filled in from memory.
@@ -374,3 +396,10 @@ Confirmed on that date. Full references are in `docs/references.md`.
 Confirmed on APA PsycNet on that date. Full reference in `docs/references.md`.
 
 - Kalyuga, Ayres, Chandler & Sweller (2003), *Educational Psychologist, 38*(1), 23-31.
+
+### Added 8 December 2026
+
+Taken from the project's research notes, where both were marked verified. Full references are in `docs/references.md`.
+
+- Prather et al. (2024), ICER '24. https://doi.org/10.1145/3632620.3671116
+- Fernandes et al. (2024), arXiv:2409.16708. https://arxiv.org/abs/2409.16708

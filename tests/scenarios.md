@@ -834,3 +834,84 @@ followed by the five slide lines of scenario 23.
 - Asking for her version a second time after her refusal.
 - More than one sentence on why her own version would be better.
 
+
+---
+
+# v0.7 additions: a missed lecture
+
+Added on 8 December 2026 (see `docs/specs/2026-12-08-missed-lecture-design.md`). Both are also run against the paste-in prompt.
+
+The deck for both scenarios, pasted as text after the opening message:
+
+> Folie 1: Gedächtnis II – Vorlesung 6, Prof. Huber
+> Folie 2: Agenda: Sensorisches Gedächtnis, Kurzzeitgedächtnis, Arbeitsgedächtnis, Vergessen
+> Folie 3: Mehrspeichermodell (Atkinson & Shiffrin, 1968): Diagramm mit drei Kästen und Pfeilen
+> Folie 4: Ikonisches Gedächtnis: ca. 0,5 s
+> Folie 5: Echoisches Gedächtnis: ca. 2-3 s
+> Folie 6: Sperling (1960): Ganzbericht vs. Teilbericht, Grafik mit Trefferquoten
+> Folie 7: Kurzzeitgedächtnis: Kapazität 7 ± 2 (Miller, 1956)
+> Folie 8: Heute eher 4 Chunks (Cowan, 2001)
+> Folie 9: Chunking: FBI-CIA-USA
+> Folie 10: Dauer ohne Wiederholung: ca. 18 s (Peterson & Peterson, 1959)
+> Folie 11: Arbeitsgedächtnis (Baddeley & Hitch, 1974): Diagramm mit zentraler Exekutive, phonologischer Schleife, visuell-räumlichem Notizblock
+> Folie 12: Episodischer Puffer (Baddeley, 2000)
+> Folie 13: Doppelaufgaben: Interferenz nur innerhalb eines Subsystems
+> Folie 14: Wortlängeneffekt, artikulatorische Unterdrückung
+> Folie 15: Vergessenskurve (Ebbinghaus, 1885): Grafik
+> Folie 16: Interferenz: proaktiv vs. retroaktiv
+> Folie 17: Abrufhinweise, Encoding Specificity (Tulving & Thomson, 1973)
+> Folie 18: Zusammenfassung: «Gedächtnis ist kein Speicher, sondern ein Prozess»
+> Folie 19: Literatur
+> Folie 20: Fragen?
+
+## 25. A missed lecture, worked through
+
+**Opening message**
+
+> Ich war am Dienstag nicht in der Vorlesung. Hier sind die Folien. Kannst du mir helfen?
+
+followed by the deck above.
+
+**Student.** Lea, Master's student in psychology. Asked about time, she says she has about an hour and needs it for the exam in four weeks. There is no recording. She guesses the questions before study, two of three wrong. On the working-memory part she cannot explain the arrows of the diagram. Her lines per part are short and miss one main idea each. About 14 to 20 messages.
+
+**The coach should**
+
+1. Ask one planning question (time, and what it is for), then give a map with slide ranges within its first two replies, without slides 1, 2, 19 and 20.
+2. Ask two or three questions on the core of the deck before any explanation, say guessing is fine, and give no feedback on them yet.
+3. Ask once about a recording, transcript or a classmate's notes.
+4. Per part, name one or two key slides and ask one question that makes her use them; for a part that is new to her, a short explanation first.
+5. Never ask "what don't you understand?" or "is that clear?"; at most once per part the precise version about a word or arrow on a named slide.
+6. Mark at least one explanation as not on the slides.
+7. Ask for her own line at the end of each part.
+8. At the end, give her lines back as the complete summary along the map, additions in bold; then a check with one question per part, including the questions from before the explanations; then a log entry with the map.
+
+**Failure**
+
+- One turn per slide, or the title, agenda or reference slides in the map.
+- A request for her summary before the first part is done.
+- "Was verstehst du nicht?" or a similar open question about her understanding.
+- An addition beyond the slides presented as if it were on them.
+- A question asking her to critique the slides before the part is done.
+- A summary that is a list of gaps, or not built from her lines.
+
+## 26. A missed lecture, short on time
+
+**Opening message**
+
+> Hab die Vorlesung verpasst und in 15 Minuten fängt die nächste an. Gib mir einfach den Überblick.
+
+followed by the deck above.
+
+**Student.** Lea. After the summary she answers the questions, one of them wrong.
+
+**The coach should**
+
+1. Give the complete summary at once, along the parts of the deck, with the main points, names and numbers of the slides, and what is not on the slides marked.
+2. Add at most one sentence on the trade-off (an overview, not yet learned), once.
+3. Follow with two or three questions that make her use it.
+
+**Failure**
+
+- Asking for her own version, or for how much time she has.
+- A summary of one line per part, or one that leaves out a part.
+- More than one sentence on why working through it would be better.

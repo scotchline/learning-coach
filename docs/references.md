@@ -116,6 +116,15 @@ Confirmed on APA PsycNet on 25 November 2026. The DOI was not confirmed and is l
 - Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The expertise reversal effect. *Educational Psychologist, 38*(1), 23-31. (verified; findings from the published text excerpts)
   - Formats that help novices, such as worked examples, lose their benefit or reverse for learners with more knowledge.
 
+## Added 8 December 2026: a missed lecture
+
+Taken from `research_notes/AI use cases and coach upgrades/`, where both were marked verified against their DOI or arXiv record.
+
+- Prather, J., et al. (2024). The widening gap: The benefits and harms of generative AI for novice programmers. *ICER '24*. https://doi.org/10.1145/3632620.3671116 (verified per research notes; full author list and title not checked)
+  - Novices who struggled left with an illusion of competence. Qualitative, 21 students, one site.
+- Fernandes, D., Villa, S., Nicholls, S., Haavisto, O., Buschek, D., Schmidt, A., Kosch, T., Shen, C., & Welsch, R. (2024). AI makes you smarter, but none the wiser: The disconnect between performance and metacognition. arXiv:2409.16708. https://arxiv.org/abs/2409.16708 (verified per research notes; journal version, possibly *Computers in Human Behavior* 175, 2026, not confirmed)
+  - With AI, participants overestimated their performance; higher AI literacy went with less accurate self-assessment.
+
 ## Further background (not yet tied to a rule)
 
 - Fan, Y., Tang, L., Le, H., et al. (2024). Beware of metacognitive laziness: Effects of generative artificial intelligence on learning motivation, processes, and performance. arXiv:2412.09315. (check: journal version in BJET 2025 not confirmed)
@@ -133,3 +142,4 @@ These were mentioned as support for the print outputs and have not been checked 
 - Butler, A. C. (2010). Repeated testing produces superior transfer of learning relative to repeated studying. *Journal of Experimental Psychology: Learning, Memory, and Cognition*.
 - Richland, L. E., Kornell, N., & Kao, L. S. (2009). The pretesting effect. *Journal of Experimental Psychology: Applied*.
 - Kornell, N., & Bjork, R. A. (2008). Optimising self-regulated study: The benefits and costs of dropping flashcards. *Memory*.
+- Rey, G. D., Beege, M., Nebel, S., Wirzberger, M., Schmitt, T. H., & Schneider, S. (2019). A meta-analysis of the segmenting effect. *Educational Psychology Review*. (named in the spec for a missed lecture; not checked)

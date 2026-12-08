@@ -106,6 +106,7 @@ Things you can say, by what students most often use AI for:
 | Prepare for an exam | "I have a statistics exam on 24 November. Quiz me on regression." |
 | Practise a conversation | "Be my examiner for my oral exam on Friday. Topic: regression." |
 | Learn a whole lecture | "I need to learn all of lecture 5, here are the slides." (The coach maps the parts, then takes them one at a time and shows what is done and what is left.) |
+| Catch up on a missed lecture | "I missed Tuesday's lecture, here are the slides." (The coach explains part by part at the key slides, marks what is not on the slides, and builds your summary from a line you write per part. Short on time? Ask for the overview.) |
 | Get through a reading | "I'm about to read chapter 3. Give me three questions to read with." Then: "Here's my summary, what did I miss?" (You get it back complete, with the additions in bold.) |
 | Check facts | "Is this right? How sure are you, and where can I check it?" |
 | Do homework | "Here's my attempt at exercise 2. Where does it go wrong?" |

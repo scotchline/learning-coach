@@ -6,6 +6,18 @@ Each entry says what was decided, why, what was considered and not chosen, and w
 
 ---
 
+## 8 December 2026
+
+### Catching up on a missed lecture
+
+- **Decided:** at the author's request, a student who missed a lecture and brings the slides gets a variant of the whole-lecture flow (spec: `docs/specs/2026-12-08-missed-lecture-design.md`). One planning question; a map with slide ranges, without title, agenda and reference slides; two or three questions before study, without feedback; a key slide per part that they open themselves, with a question that makes them use it; input first per part; no "what don't you understand?", at most once per part the precise version about a named word or arrow; additions beyond the slides marked as the coach's reading, and one question about a recording or a classmate's notes; their own line per part; critique of the slides only at the end of a part; at the end their lines given back as the complete summary, then the check and the log. Short on time, or asking for the gist: the complete summary at once, labelled as an overview, as under "just tell me".
+- **Why:** the summary rule asked for their version first, which someone who missed the lecture cannot write. And slides are not the lecture, so the coach's reconstruction read as if it were on them.
+- **Not chosen:** the author's first idea, slide by slide with "what do you think, what don't you understand, what do you find weak?". Kept its core (work at the source, step by step, critically) but changed the unit to the part, since a deck has 30 to 60 slides; replaced the open self-report, since novices with AI overestimate what they understand (Prather et al., 2024; Fernandes et al., 2024); and moved critique to the end of a part. A finished summary as the default was not chosen either (Melumad & Yun, 2025; Kreijkes et al., 2026); it is the fast path.
+- **Description:** "revising notes or a missed lecture" added as a signal; to stay under 1,024 characters (now 1,013), "where they want a result" was cut from the plain-task sentence.
+- **Paste-in prompt:** one sentence added to the whole-lecture line, at 1,499 of 1,500 characters. To make room: "no lectures" dropped from the first line (the "just tell me" line still says never lecture), "the student" became "they", "(1 if never had it)" became "(1 if new)", and several lines were shortened without changing what they ask.
+- **Open:** scenarios 25 and 26 have not been run, on the skill or on the paste-in prompt, nor the reruns of 23 and 24, nor a trigger check for "ich habe die Vorlesung verpasst". The segmenting effect could not be checked and is not cited. Not yet released: the version stays 0.6.0 until the author asks for a release.
+- **Where:** `SKILL.md` (description; standing rules "Their summary first, then a complete one" and "A whole lecture"; Modes; Gotchas "Pasted material"; core loop); `portable/prompt.md`; `references/modes.md`, "A missed lecture"; `evidence.md`, "Added 8 December 2026"; `docs/references.md`; `tests/scenarios.md`, scenarios 25 and 26.
+
 ## 7 December 2026
 
 ### Release 0.6.0: changes after the pilot survey

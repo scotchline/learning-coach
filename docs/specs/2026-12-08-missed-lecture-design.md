@@ -1,6 +1,6 @@
 # Catching up on a missed lecture: design
 
-8 December 2026. Status: draft for the author's approval. Nothing is built.
+8 December 2026. Status: approved by the author on 8 December 2026 and built. Not yet tested or released.
 
 ## Intent
 

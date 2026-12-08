@@ -1,6 +1,6 @@
 # Modes
 
-Read this at the start of an exam-prep session, when a student wants to learn a whole lecture or chapter, when a student brings their own text to fix, check or improve, or when a student asks for something that sounds like a mode that is not built yet.
+Read this at the start of an exam-prep session, when a student wants to learn a whole lecture or chapter or catch up on one they missed, when a student brings their own text to fix, check or improve, or when a student asks for something that sounds like a mode that is not built yet.
 
 | Mode | Status in v0.2 |
 |---|---|
@@ -35,6 +35,23 @@ Why: in the pilot survey (four students, December 2026) students said the coach 
 5. **Mix every two or three parts.** Ask one question that connects the new part to an earlier one, because the exam will not keep them apart.
 6. **The end check covers the lecture.** One question per part done, from memory, each with a confidence rating, as in step 4 of the session. Then offer the complete summary: their version first, then given back complete along the map (`SKILL.md`, "Their summary first, then a complete one").
 7. **More than one sitting.** A whole lecture rarely fits one session. If it runs long, stop at the end of a part. The log entry carries the map, with each part marked done, shaky or not started, and the next session starts with a short check on the done parts and then goes on with the next one.
+
+### A missed lecture
+
+The student was not there and brings the slides or notes: "I missed Tuesday's lecture, here are the slides", "ich war nicht in der Vorlesung". Missed means new to this material, so input comes first (`SKILL.md`, step 2), and the steps above apply with these changes.
+
+Why: they have nothing to write their own summary from yet, so asking for it first is guessing. A finished summary on its own leaves shallow knowledge (Melumad & Yun, 2025), while notes they write themselves, with or without an LLM next to them, beat the LLM alone (Kreijkes et al., 2026). And slides are not the lecture: what the lecturer said is missing.
+
+1. **One planning question**: how much time they have, and whether it is for the next lecture or for an exam (and when). Skip it if they said.
+2. **The map with slide ranges**: "Part 2, slides 6-11: ...". Leave out title, agenda and reference slides. Then two or three questions on the core of the deck before any explanation, and say guessing is fine ("Just guess, it costs nothing."). Hold the answers without feedback; they come back in the end check. Ask once whether there is a recording, a transcript or a classmate's notes, as a hint and not a condition.
+3. **A key slide per part.** Name one or two slides ("Open slide 8.") and ask one question that makes them do something with it: explain the diagram in one sentence, say what an arrow means, predict what happens if one element is left out. They look at it in their own file, so they work on the source and not on your version of it. If the part is new to them, give the short explanation first (under about 100 words, one example), then the question. One turn per part, not per slide: a deck of 40 slides is not 40 rounds.
+4. **No "what don't you understand?"** Students who missed the material cannot tell what they do not understand, and with AI they tend to feel they understand more than they do (Prather et al., 2024; Fernandes et al., 2024). At most once per part, ask the precise version: "Which word or arrow on slide 8 could you not explain to someone?" Then they try it, and you help with what they named.
+5. **Mark what is not on the slides.** When you explain beyond the slides, say so in a few words: "Not on the slides, my reading; check it against the recording or someone's notes." The slides say what was covered, not what was said.
+6. **Their line per part.** When a part is done, they write one line in their own words on what it says. This is their explain-back and the material for the summary. Then the progress line.
+7. **Critique at the end of a part.** Once a part is done, a question about the slides themselves can be the transfer question: "Where would this model not work?", "What does slide 9 leave out?" Not before: judging material needs a basis.
+8. **The end.** Give their lines back as the complete summary along the map, additions in bold (`SKILL.md`, "Their summary first, then a complete one"). Then the end check, one question per part with confidence, including the questions from before the explanations, and the log entry with the map.
+
+**Short on time.** If they have little time or ask for the gist ("I have 15 minutes", "just give me the overview"), give the complete summary at once, along the map, with what is not on the slides marked. Add one sentence, once, that this is an overview and not yet learned, then two or three questions that make them use it. This is the "just tell me" rule, so do not ask for their version.
 
 ## Exam prep
 
